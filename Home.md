@@ -1,0 +1,15 @@
+Welcome to the openApotti wiki!
+
+Recommended Reading for Developers:
+
+Java Programming
+https://en.wikibooks.org/wiki/Java_Programming
+
+Java For Testers
+By: Alan Richardson
+
+Beginning JSP, JSF and Tomcat, 2nd Edition
+By: Giulio Zambon
+
+Pro Apache Ant (Expert’s Voice in Java)
+By: Matthew Moodie
