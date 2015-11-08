@@ -1,4 +1,4 @@
-## Welcome to the openApotti wiki!
+## Welcome to the AvoinApotti wiki!
 
 Recommended Reading for Developers:
 * Java Programming, https://en.wikibooks.org/wiki/Java_Programming
