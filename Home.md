@@ -9,5 +9,4 @@ Recommended Reading for Developers:
 Useful Links:
 [Tomcat on Apache](https://github.com/turnkeylinux-apps/tomcat-apache)
 
-
 If there is something there you feel you can tackle, please Write the Docs.
