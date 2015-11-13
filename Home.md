@@ -5,3 +5,6 @@ Recommended Reading for Developers:
 * Java For Testers, By: Alan Richardson
 * Beginning JSP, JSF and Tomcat, 2nd Edition, By: Giulio Zambon
 * Pro Apache Ant (Expert’s Voice in Java), By: Matthew Moodie
+
+Useful Links:
+[Tomcat on Apache](https://github.com/turnkeylinux-apps/tomcat-apache)
